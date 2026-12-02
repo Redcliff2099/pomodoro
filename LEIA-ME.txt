@@ -1,0 +1,26 @@
+THE STRATEGIST — MVP 0.1
+
+COMO ABRIR
+1. Baixe o arquivo index.html.
+2. Abra-o em um navegador moderno (Chrome, Edge, Firefox ou Safari).
+3. Os dados ficam salvos no armazenamento local do próprio navegador.
+
+O QUE JÁ FUNCIONA NESTA VERSÃO
+- Navegação entre Dashboard, The Task Room, Calendário, Ambient Room, The Other Self, Analytics, Metas, Notas, Conquistas e Configurações.
+- Pomodoro com tempos personalizáveis, ciclos, pausa e retomada.
+- Tarefas avulsas e de projetos, categorias, prioridades, prazo, horário, estimativa, recorrência em intervalo de dias e estados.
+- Visualização de tarefas em lista e Kanban com arrastar e soltar.
+- Marcar tarefas como concluídas, reabrir concluídas e registrar tempo manualmente.
+- Iniciar Pomodoro diretamente de uma tarefa.
+- Calendário mensal e semanal.
+- XP, níveis, atributos e algumas conquistas automáticas.
+- Metas, notas e reflexões pessoais.
+- Paisagens sonoras sintetizadas no navegador e reprodução de um arquivo de áudio escolhido localmente.
+- Exportação e importação de backup JSON.
+
+LIMITAÇÕES DO MVP
+- É um protótipo funcional local, não um serviço hospedado nem sincronizado entre dispositivos.
+- Playlists musicais comerciais/licenciadas ainda não estão conectadas. O Ambient Room inclui sons sintetizados e aceita áudio local escolhido pelo usuário.
+- O reagendamento automático acontece quando o aplicativo é aberto e identifica tarefas com prazo anterior ao dia atual; não há execução em segundo plano com o navegador fechado.
+- Algumas áreas têm a estrutura inicial e podem receber refinamentos em versões seguintes.
+- Faça backups em Configurações > Exportar backup para evitar perder dados ao limpar o armazenamento do navegador.
